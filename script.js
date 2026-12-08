@@ -1,20 +1,20 @@
-function selectVersion() {
-const version = document.getElementById("version").value;
-const status = document.getElementById("status");
 
-if (version === "") {
-status.textContent = "Please choose a version first.";
-return;
-}
+document.addEventListener("DOMContentLoaded", function () {
+  const button = document.getElementById("goldhen");
+  const status = document.getElementById("goldhen-status");
 
-status.textContent =
-"Selected PS4 version: " + version +
-". Compatibility needs verification.";
-}
+  if (!button || !status) {
+    console.error("GOLDHEN button or status element not found.");
+    return;
+  }
 
-function showGoldhenMessage() {
-const message = document.getElementById("goldhen-status");
+  button.addEventListener("click", function () {
+    status.textContent = "GOLDHEN: Ready.";
+    button.disabled = true;
 
-message.textContent =
-"GoldHEN launcher is not configured on this page.";
-}
+    status.textContent =
+      "Button activated. No GoldHEN files have been loaded or executed.";
+
+    button.disabled = false;
+  });
+});
