@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAMZA STATION</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>HAMZA STATION</h1>
+<p>PLAY • MOD • ENJOY</p>
+
+<h2>SELECT YOUR PS4 SOFTWARE</h2>
+
+<select id="version">
+<option value="">Choose your version</option>
+<option>6.72</option>
+<option>7.00</option>
+<option>7.02</option>
+<option>7.50</option>
+<option>7.51</option>
+<option>7.55</option>
+<option>8.00</option>
+<option>8.01</option>
+<option>8.03</option>
+<option>8.50</option>
+<option>8.52</option>
+<option>9.00</option>
+<option>9.03</option>
+<option>9.04</option>
+<option>9.50</option>
+<option>9.60</option>
+<option>10.00</option>
+<option>10.01</option>
+<option>10.50</option>
+<option>10.70</option>
+<option>10.71</option>
+<option>11.00</option>
+<option>11.02</option>
+<option>11.50</option>
+<option>11.52</option>
+<option>12.00</option>
+<option>12.02</option>
+<option>12.50</option>
+<option>12.52</option>
+<option>13.00</option>
+<option>13.02</option>
+<option>13.50</option>
+<option>13.52</option>
+<option>14.00</option>
+<option>14.02</option>
+</select>
+
+<br><br>
+
+<button onclick="selectVersion()">
+SELECT VERSION
+</button>
+
+<p id="status">Please select your PS4 version.</p>
+
+<h2>GOLDHEN</h2>
+
+<button id="goldhen" onclick="showGoldhenMessage()">
+GOLDHEN
+</button>
+
+<p id="goldhen-status"></p>
+
+<footer>
+HAMZA
+<br>
+HAMZA STATION
+</footer>
+
+<script>
+function selectVersion() {
+const version = document.getElementById("version").value;
+const status = document.getElementById("status");
+
+if (version === "") {
+status.textContent = "Please choose a version first.";
+} else {
+status.textContent =
+"Selected PS4 version: " + version +
+". Compatibility needs verification.";
+}
+}
+
+function showGoldhenMessage() {
+document.getElementById("goldhen-status").textContent =
+"GoldHEN launcher is not configured on this page.";
+}
+</script>
+
+</body>
+</html^
