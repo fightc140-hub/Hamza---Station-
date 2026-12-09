@@ -3,96 +3,63 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HAMZA STATION</title>
+<title>Hamza Station - PS4 / PS5</title>
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<h1>HAMZA STATION</h1>
-<p>PLAY • MOD • ENJOY</p>
+<header class="topbar">
+<div class="brand">👑 Hamza Station</div>
+<div class="slogan">PLAY 🔴 MOD 🔵 ENJOY</div>
+<div class="console">🎮 PS4 / PS5</div>
+</header>
 
-<h2>SELECT YOUR PS4 SOFTWARE</h2>
+<main class="hero">
 
-<select id="version">
-<option value="">Choose your version</option>
-<option>6.72</option>
-<option>7.00</option>
-<option>7.02</option>
-<option>7.50</option>
-<option>7.51</option>
-<option>7.55</option>
-<option>8.00</option>
-<option>8.01</option>
-<option>8.03</option>
-<option>8.50</option>
-<option>8.52</option>
-<option>9.00</option>
-<option>9.03</option>
-<option>9.04</option>
-<option>9.50</option>
-<option>9.60</option>
-<option>10.00</option>
-<option>10.01</option>
-<option>10.50</option>
-<option>10.70</option>
-<option>10.71</option>
-<option>11.00</option>
-<option>11.02</option>
-<option>11.50</option>
-<option>11.52</option>
-<option>12.00</option>
-<option>12.02</option>
-<option>12.50</option>
-<option>12.52</option>
-<option>13.00</option>
-<option>13.02</option>
-<option>13.50</option>
-<option>13.52</option>
-<option>14.00</option>
-<option>14.02</option>
-</select>
+<div class="side">
+<div class="ps-logo">PS5</div>
+<div class="controller">🎮</div>
+</div>
 
-<br><br>
+<section class="main-content">
+<div class="crown">👑</div>
 
-<button onclick="selectVersion()">
-SELECT VERSION
-</button>
+<h1>HAMZA<br><span>STATION</span></h1>
 
-<p id="status">Please select your PS4 version.</p>
+<a class="goldhen" href="#goldhen-info">
+<span>👑</span>
+<span>GOLDHEN</span>
+<b>›</b>
+</a>
 
-<h2>GOLDHEN</h2>
+<p class="version">PS4 • VERSION INFORMATION</p>
+</section>
 
-<button id="goldhen" onclick="showGoldhenMessage()">
-GOLDHEN
-</button>
+<div class="side">
+<div class="ps-logo">PS4</div>
+<div class="controller">🎮</div>
+</div>
 
-<p id="goldhen-status"></p>
+</main>
+
+<section class="features">
+<div class="feature blue">🎮 PS5 Support</div>
+<div class="feature red">🎮 PS4 Support</div>
+<div class="feature blue">🛡️ Easy & Safe</div>
+<div class="feature red">🔄 Always Updated</div>
+</section>
+
+<section class="info" id="goldhen-info">
+<h2>WELCOME TO HAMZA STATION</h2>
+<p>Your PlayStation gaming hub.</p>
+<p>GoldHEN information and compatibility details.</p>
+</section>
 
 <footer>
-HAMZA
-<br>
-HAMZA STATION
+<span>Made with ❤️ for PlayStation</span>
+<span>👑 Hamza • Play Free... Be King 👑</span>
+<span>Enjoy Your Game 🎮</span>
 </footer>
 
-<script>
-function selectVersion() {
-const version = document.getElementById("version").value;
-const status = document.getElementById("status");
-
-if (version === "") {
-status.textContent = "Please choose a version first.";
-} else {
-status.textContent =
-"Selected PS4 version: " + version +
-". Compatibility needs verification.";
-}
-}
-
-function showGoldhenMessage() {
-document.getElementById("goldhen-status").textContent =
-"GoldHEN launcher is not configured on this page.";
-}
-<script src="script.js"></script>
 </body>
-</html^
+</html>
